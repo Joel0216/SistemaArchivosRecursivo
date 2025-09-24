@@ -1,0 +1,15 @@
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\bin\Debug\net9.0\SistemaArchivosRecursivo.exe
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\bin\Debug\net9.0\SistemaArchivosRecursivo.deps.json
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\bin\Debug\net9.0\SistemaArchivosRecursivo.runtimeconfig.json
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\bin\Debug\net9.0\SistemaArchivosRecursivo.dll
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\bin\Debug\net9.0\SistemaArchivosRecursivo.pdb
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\obj\Debug\net9.0\SistemaArchivosRecursivo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\obj\Debug\net9.0\SistemaArchivosRecursivo.AssemblyInfoInputs.cache
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\obj\Debug\net9.0\SistemaArchivosRecursivo.AssemblyInfo.cs
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\obj\Debug\net9.0\SistemaArchivosRecursivo.csproj.CoreCompileInputs.cache
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\obj\Debug\net9.0\SistemaArchivosRecursivo.sourcelink.json
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\obj\Debug\net9.0\SistemaArchivosRecursivo.dll
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\obj\Debug\net9.0\refint\SistemaArchivosRecursivo.dll
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\obj\Debug\net9.0\SistemaArchivosRecursivo.pdb
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\obj\Debug\net9.0\SistemaArchivosRecursivo.genruntimeconfig.cache
+C:\Users\denic\Downloads\Problema\SistemaArchivosRecursivo\obj\Debug\net9.0\ref\SistemaArchivosRecursivo.dll
